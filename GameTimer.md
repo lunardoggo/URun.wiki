@@ -6,6 +6,8 @@
 * OnGameStopped:       wird aufgerufen, sobald der GameTimer beendet wird und der letzte GameCycle durchgelaufen ist
 
 **Methoden**
+* Start: Startet die Spielschleife
+* Stop:  Setzt RunGameCycle auf false und lässt den letzten GameCycle durchlaufen, bevor die Schleife beendet wird
 
 **Eigenschaften**
 * RunGameCycle:    Gibt zurück, oder setzt, ob der nächste GameCycle durchlaufen soll
